@@ -6,7 +6,7 @@
   "id": "did:web:HakimAsa.github.io:inji-vc-did:dev1",
   "verificationMethod": [
     {
-      "publicKeyMultibase": "z6MkoCADGJnRqY7VB1QYCkBDBCRiBS3RrFVnsQ9Zpp4C6r16",
+      "publicKeyMultibase": "z6MknbFC2km9efLRyGFH1ts9skP1C6C6TmbRkWU7wNVbjGP4",
       "controller": "did:web:HakimAsa.github.io:inji-vc-did:dev1",
       "id": "did:web:HakimAsa.github.io:inji-vc-did:dev1#oTp4M35iSXD-txzhb0ccM3m6oqnL8U04jKSiX-0pK9I",
       "type": "Ed25519VerificationKey2020",
